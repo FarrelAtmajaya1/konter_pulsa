@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    body {
+        @apply bg-konter-bg text-konter-text;
+    }
+}
+
+@layer components {
+    .card {
+        @apply bg-konter-surface border border-konter-border rounded-xl shadow-sm;
+    }
+
+    .input-base {
+        @apply rounded-lg border-konter-border focus:border-konter-accent focus:ring-konter-accent;
+    }
+
+    .btn-primary {
+        @apply inline-flex items-center justify-center rounded-lg px-4 py-2 font-semibold text-white bg-konter-primary hover:bg-konter-primaryHover focus:outline-none focus:ring-2 focus:ring-konter-accent;
+    }
+    .btn-secondary {
+        @apply inline-flex items-center justify-center rounded-lg px-4 py-2 font-semibold text-konter-text bg-white border border-konter-border hover:bg-konter-bg focus:outline-none focus:ring-2 focus:ring-konter-accent;
+    }
+    .btn-danger {
+        @apply inline-flex items-center justify-center rounded-lg px-4 py-2 font-semibold text-white bg-konter-danger hover:opacity-90 focus:outline-none focus:ring-2 focus:ring-konter-accent;
+    }
+
+    .table-base {
+        @apply w-full border border-konter-border rounded-xl overflow-hidden;
+    }
+    .table-head {
+        @apply bg-konter-primary text-white text-sm;
+    }
+    .table-row {
+        @apply border-t border-konter-border text-sm;
+    }
+}
